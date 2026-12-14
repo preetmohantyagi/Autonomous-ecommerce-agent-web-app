@@ -1,22 +1,20 @@
 
 function HeroSection() {
   return (
-    <section className="flex items-center justify-between gap-8 px-8 py-8">
+    <section className="flex flex-col md:flex-row items-center justify-between gap-8 px-8 py-12">
         <div className="flex flex-col gap-6 max-w-xl ">
             <h1 className="text-5xl font-bold text-gray-900">
-                Your Shopping Journey, Powered by Intelligence.
+                Your Personal AI Shopping Agent
             </h1>
             <p className="text-lg text-gray-600 leading-relaxed">
-                Meet your personal AI shopping agent that understands your
-                needs, discovers the perfect products, and brings your ideas
-                to life with AI-powered room visualization.
+                Tell ShopPilot what you're looking for. Our intelligent shopping agent understands your needs, finds products that match your preferences and budget, and helps you build the perfect shopping cart — all through a simple conversation
             </p>
             <div className="flex gap-4">
-                <button className="bg-lime-700 text-white px-6 py-3 rounded-lg">
+                <button className="bg-lime-700 text-white px-6 py-3 rounded-lg hover:bg-lime-800 transition-colors">
                 Start Shopping
                 </button>
-                <button className="border-2 border-lime-700 text-lime-700 px-6 py-3 rounded-lg">
-                Visualize Your Room
+                <button className="border-2 border-lime-700 text-lime-700 px-6 py-3 rounded-lg hover:bg-lime-100 transition-colors">
+                Explore How It Works
                 </button>
             </div>
         </div>
