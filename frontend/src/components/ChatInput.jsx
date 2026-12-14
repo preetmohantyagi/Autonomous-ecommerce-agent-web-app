@@ -1,7 +1,7 @@
 import {useState} from 'react'
 import { Send } from 'lucide-react'
 
-function ChatInput() {
+function ChatInput({onSendMessage}) {
 
     const [message,setMessage]= useState("")
      return (
@@ -16,6 +16,10 @@ function ChatInput() {
         />
 
         <button
+        onClick={()=>{
+            onSendMessage(message)
+            setMessage("")
+        }}
         type='button'
         disabled={!message.trim()}
         className="rounded-lg bg-blue-600 p-3 text-white hover:bg-blue-700 disabled:opacity-50">
